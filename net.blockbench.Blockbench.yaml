@@ -53,8 +53,8 @@ modules:
         path: net.blockbench.Blockbench.png
       - type: file
         dest-filename: blockbench.AppImage
-        url: https://github.com/JannisX11/blockbench/releases/download/v5.2.2/Blockbench_5.2.2.AppImage
-        sha256: 375fb8da33b8b9ad0f1f790836ed83020b6e987a56e23184d31d6ccf3132ac3b
+        url: https://github.com/JannisX11/blockbench/releases/download/v5.2.3/Blockbench_5.2.3.AppImage
+        sha256: 315a1434ad028b86b9de1cf6b2a83e9d49c466f53c358ac66ec8d4217afa7914
         x-checker-data:
           type: json
           url: https://api.github.com/repos/JannisX11/blockbench/releases/latest
